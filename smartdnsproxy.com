@@ -1,127 +1,63 @@
-SDPPYnwvNviIEbS
-za94msh@pithu.org
-
-(expiring on Tuesday, July 29, 2025)
-
-Country	City	Server name	SmartVPN	Torrent/P2P
-Canada	Toronto	ca-tor2-smart.serverlocation.co	YES	YES
-Netherlands	Amsterdam	nl-am-smart.serverlocation.co	YES	YES
-Sweden	Stockholm	se-st-smart.serverlocation.co	YES	YES
-Switzerland	Zurich	ch-zr3-smart.serverlocation.co	YES	YES
-Austria	Vienna	at-vn.serverlocation.co	NO	
-Australia	Melbourne	au-mel2-smart.serverlocation.co	YES	
-Australia	Sydney	au-sy1-smart.serverlocation.co	YES	
-Brazil	São Paulo	br-sp2-smart.serverlocation.co	YES	
-Canada	Montreal	ca-mr3-smart.serverlocation.co	YES	
-Denmark	Copenhagen	dk-cp-smart.serverlocation.co	YES	
-France	Paris	fr-pr1-smart.serverlocation.co	YES	
-France	Paris	fr-pr.serverlocation.co	NO	
-Germany	Frankfurt	de-fra-smart.serverlocation.co	YES	
-Greece	Athens	gr-at.serverlocation.co	NO	
-Hong Kong	Hong Kong	hk-smart.serverlocation.co	YES	
-India	Bangalore	in-bg2-smart.serverlocation.co	YES	
-India	Mumbai	in-mb.serverlocation.co	NO	
-Ireland	Dublin	ie-db.serverlocation.co	NO	
-Italy	Milan	it-ml.serverlocation.co	NO	
-Japan	Tokyo	jp-tk2-smart.serverlocation.co	YES	
-New Zealand	Auckland	nz-ac-smart.serverlocation.co	YES	
-Norway	Oslo	no-os.serverlocation.co	NO	
-Singapore	Singapore	sg3-smart.serverlocation.co	YES	
-South Africa	Johannesburg	za-jh2-smart.serverlocation.co	YES	
-Spain	Madrid	es-md2-smart.serverlocation.co	YES	
-Spain	Madrid	es-md.serverlocation.co	NO	
-Switzerland	Zurich	ch-zr.serverlocation.co	NO	
-Turkey	Istanbul	tr-is2-smart.serverlocation.co	YES	
-UAE	Dubai	uae-db2-smart.serverlocation.co	YES	
-United Kingdom	London	uk-lon2-smart.serverlocation.co	YES	
-United Kingdom	London	uk-lon.serverlocation.co	NO	
-United States	Las Vegas	us-las-smart.serverlocation.co	YES	
-United States	Los Angeles	us-la2-smart.serverlocation.co	YES	
-United States	Los Angeles	us-la2.serverlocation.co	NO	
-United States	Chicago	us-ch.serverlocation.co	NO	
-United States	Miami	us-mi1-smart.serverlocation.co	YES	
-United States	New York	us-ny2-smart.serverlocation.co	YES	
-United States	New York	us-ny1.serverlocation.co	NO	
-United States	Orlando	us-or.serverlocation.co	NO
-
-Australia, Sydney
-54.66.128.66
-Australia, Melbourne
-118.127.62.179
-Brazil, Sao Paulo
-54.94.226.225
-Canada, Montreal
-169.54.78.85
-Canada, Montreal 2
-104.152.211.99
-Canada, Toronto
-169.53.182.120
-Canada, Vancouver
-67.231.17.253
-Denmark, Copenhagen
-82.103.129.72
-Germany, Frankfurt
-54.93.173.153
-France, Paris
-45.77.61.165
-India, Chennai
-169.38.73.5
-India, Mumbai
-35.154.249.83
-Ireland, Dublin
-54.229.171.243
-Israel, Rosh Haayin
-195.28.181.161
-Italy, Milan
-95.141.39.236
-Japan, Tokyo
-54.64.107.105
-Mexico
-216.238.71.110
-Netherlands, Amsterdam
-46.166.189.68
-New Zealand
-223.165.64.97
-_
-Singapore
-54.255.130.140
-South Africa 1
-102.135.163.26
-South Africa 2
-129.232.164.26
-South Korea, Seoul
-13.125.194.42
-Spain, Madrid
-185.93.3.163
-Sweden, Stockholm
-46.246.29.69
-Switzerland
-81.17.17.170
-Turkey, Istanbul
-212.68.53.188
-188.132.173.38
-United Arab Emirates, Dubai
-45.9.250.164
-United Kingdom, London
-35.178.60.174
-US East - N. Virginia
-23.21.43.50
-US East - Miami
-149.28.105.215
-US East - New Jersey
-149.28.40.219
-US Center - Atlanta
-45.32.218.29
-US Center - Chicago
-107.191.48.176
-US Center - Dallas
-169.53.235.135
-US West - Los Angeles 1
-54.183.15.10
-US West - Los Angeles 2
-149.28.65.242
-US West - Seattle
-45.77.215.146
-
-IPsec pre-shared key:s3CuREpaSs412
-
+socks5://SDPwDILxrsaLwRE:123456@45.9.250.186:1080
+socks5://SDPwDILxrsaLwRE:123456@104.254.90.218:1080
+socks5://SDPwDILxrsaLwRE:123456@163.123.140.202:1080
+socks5://SDPwDILxrsaLwRE:123456@80.97.44.31:1080
+socks5://SDPwDILxrsaLwRE:123456@181.214.52.26:1080
+socks5://SDPwDILxrsaLwRE:123456@46.166.143.132:1080#NL
+socks5://SDPwDILxrsaLwRE:123456@45.136.113.103:1080
+socks5://SDPwDILxrsaLwRE:123456@45.89.173.66:1080
+socks5://SDPwDILxrsaLwRE:123456@38.180.151.218:1080
+socks5://SDPwDILxrsaLwRE:123456@188.132.173.34:1080
+socks5://SDPwDILxrsaLwRE:123456@46.166.143.38:1080
+socks5://SDPwDILxrsaLwRE:123456@37.221.112.226:1080
+socks5://SDPwDILxrsaLwRE:123456@5.45.184.13:1080
+socks5://SDPwDILxrsaLwRE:123456@65.20.71.73:1080
+socks5://SDPwDILxrsaLwRE:123456@89.47.234.42:1080
+socks5://SDPwDILxrsaLwRE:123456@69.28.92.139:1080
+http://SDPwDILxrsaLwRE:123456@217.170.205.83:3128#no-os.serverlocation.co
+socks5://SDPwDILxrsaLwRE:123456@185.126.34.99:1080
+socks5://SDPwDILxrsaLwRE:123456@149.154.153.177:1080
+socks5://SDPwDILxrsaLwRE:123456@185.76.11.33:1080
+socks5://SDPwDILxrsaLwRE:123456@128.199.22.195:1080
+socks5://SDPwDILxrsaLwRE:123456@185.93.3.167:1080
+socks5://SDPwDILxrsaLwRE:123456@118.127.62.187:1080
+socks5://SDPwDILxrsaLwRE:123456@107.182.128.98:1080
+socks5://SDPwDILxrsaLwRE:123456@209.182.101.70:1080
+socks5://SDPwDILxrsaLwRE:123456@38.34.185.11:1080
+socks5://SDPwDILxrsaLwRE:123456@81.17.17.189:1080
+socks5://SDPwDILxrsaLwRE:123456@194.102.180.155:1080
+socks5://SDPwDILxrsaLwRE:123456@194.102.180.66:1080
+socks5://SDPwDILxrsaLwRE:123456@95.129.40.33:1080
+socks5://SDPwDILxrsaLwRE:123456@194.102.181.77:1080
+socks5://SDPwDILxrsaLwRE:123456@92.119.176.194:1080
+socks5://SDPwDILxrsaLwRE:123456@209.182.101.26:1080
+socks5://SDPwDILxrsaLwRE:123456@217.170.205.83:1080
+socks5://SDPwDILxrsaLwRE:123456@82.103.130.71:1080
+socks5://SDPwDILxrsaLwRE:123456@88.150.151.101:1080
+socks5://SDPwDILxrsaLwRE:123456@89.45.6.178:1080
+socks5://SDPwDILxrsaLwRE:123456@221.121.135.61:1080
+http://SDPwDILxrsaLwRE:123456@82.103.130.71:3128#Denmark
+http://SDPwDILxrsaLwRE:123456@149.154.153.177:3128#Austria
+http://SDPwDILxrsaLwRE:123456@209.95.52.21:3128#us-ny1.serverlocation.co
+http://SDPwDILxrsaLwRE:123456@91.198.123.2:3128#NL-91.198.123.2
+http://SDPwDILxrsaLwRE:123456@92.39.53.108:3128#ch-zr3-smart.serverlocation.co
+http://SDPwDILxrsaLwRE:123456@95.129.40.33:3128#Greece
+http://SDPwDILxrsaLwRE:123456@95.141.42.194:3128#it-ml.serverlocation.co
+http://SDPwDILxrsaLwRE:123456@de-fra-smart.serverlocation.co:3128
+http://SDPwDILxrsaLwRE:123456@dk-cp-smart.serverlocation.co:3128#dk-cp-smart.serverlocation.co
+http://SDPwDILxrsaLwRE:123456@104.254.90.218:3128#Canada
+http://SDPwDILxrsaLwRE:123456@118.127.62.187:3128#Australia-Melbourne
+http://SDPwDILxrsaLwRE:123456@128.199.22.195:3128#India
+http://SDPwDILxrsaLwRE:123456@89.45.6.178:3128
+http://SDPwDILxrsaLwRE:123456@38.180.151.218:3128#Ireland%20
+http://SDPwDILxrsaLwRE:123456@69.28.92.139:3128#us-or.serverlocation.co
+http://SDPwDILxrsaLwRE:123456@65.20.71.73:3128
+http://SDPwDILxrsaLwRE:123456@46.166.143.38:3128
+http://SDPwDILxrsaLwRE:123456@46.166.143.132:3128#nl-am-smart.serverlocation.co
+http://SDPwDILxrsaLwRE:123456@46.166.143.132:3128#nl-am-smart.serverlocation.co
+http://SDPwDILxrsaLwRE:123456@45.9.250.186:3128#uae-db2-smart.serverlocation.co
+http://SDPwDILxrsaLwRE:123456@gr-at.serverlocation.co:3128#gr-at.serverlocation.co
+http://SDPwDILxrsaLwRE:123456@181.214.52.26:3128
+http://SDPwDILxrsaLwRE:123456@188.126.73.130:3128#se-st-smart.serverlocation.co
+http://SDPwDILxrsaLwRE:123456@194.102.180.66:3128#France%20
+http://SDPwDILxrsaLwRE:123456@194.102.180.155:3128#France
