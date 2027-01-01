@@ -71,7 +71,7 @@
       "streamSettings": {
         "network": "raw",
         "sockopt": {
-          "dialerProxy": "chain-proxy-1-ITC-85.185.4.4=85.185.206.169-Hi"
+          "dialerProxy": "chain-proxy-1-IRC-TCI-91.92.131.115-Hi"
         }
       },
       "mux": {
@@ -80,10 +80,10 @@
       }
     },
     {
-      "tag": "chain-proxy-1-ITC-85.185.4.4=85.185.206.169-Hi",
+      "tag": "chain-proxy-1-IRC-TCI-91.92.131.115-Hi",
       "protocol": "socks",
       "settings": {
-        "address": "85.185.4.6",
+        "address": "91.92.131.115",
         "port": 1080
       },
       "streamSettings": {
