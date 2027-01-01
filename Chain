@@ -71,7 +71,7 @@
       "streamSettings": {
         "network": "raw",
         "sockopt": {
-          "dialerProxy": "chain-proxy-1-Sepanta-85.133.181.130-Hi"
+          "dialerProxy": "chain-proxy-1-IRC-TCI-91.92.131.115-Hi"
         }
       },
       "mux": {
@@ -80,10 +80,10 @@
       }
     },
     {
-      "tag": "chain-proxy-1-Sepanta-85.133.181.130-Hi",
+      "tag": "chain-proxy-1-IRC-TCI-91.92.131.115-Hi",
       "protocol": "socks",
       "settings": {
-        "address": "85.133.181.130",
+        "address": "91.92.131.115",
         "port": 1080
       },
       "streamSettings": {
